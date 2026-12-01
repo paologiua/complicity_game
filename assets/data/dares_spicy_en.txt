@@ -1,40 +1,200 @@
-Give your most seductive look to a player chosen by your opponents
-Whisper a compliment in the ear of the player on your right
-Tell the story of your first kiss
-Try your best pick-up line on an opponent
-Reveal who in this room has the best smile
-Tell the story of your most disastrous date
-Slow dance for 20 seconds with a player chosen by your opponents
-Write a word with your finger on a player's back: they have to guess it
-Reveal your most embarrassing crush
-Give a 30 second shoulder massage to the player on your left
-Look a player in the eyes for 20 seconds without laughing
-Describe your ideal date
-Blow a kiss to every player, one by one
-Reveal the most romantic thing you have done for someone
-Read the last message you sent in a sultry voice
-Reveal what you notice first in someone you like
-~ Hold hands with the player on your right until your next turn
-Dedicate a love song to a player and sing one line of it
-Reveal the best kiss you ever had
-Make a theatrical declaration of love to an object in the room
-Reveal who in this room you would take out to dinner
-Wink at every player, one by one
-Tell the nicest compliment you have ever received
-Describe your ideal type in three words
-Reveal what makes you blush the most
-Do a sexy catwalk from one side of the room to the other
-Tell the most embarrassing message you ever sent by mistake
-Whisper a player's name in your most sensual voice
-Reveal the strangest place where you have kissed someone
-Kiss the hand of a player chosen by your opponents
-Tell the biggest lie you ever told to impress someone
-Show how you flirt when you like someone
-Reveal a song that makes you think of someone special
-Serenade an opponent for ten seconds
-Reveal the craziest thing you have done for love
-Describe your first love without saying their name
-Stroke the hair of the person on your left for ten seconds
-Reveal who in this room dresses best
-Tell your worst embarrassing moment in front of someone you liked
-Read a shopping list out loud as if it were a love poem
+Give a player chosen by the group your most seductive look, then ruin it with a fake sneeze.
+Whisper a compliment to the player on your right that would look good on a box of laundry detergent.
+Make up a first-kiss story interrupted by a smoke alarm. Do the alarm sound too.
+Try a pickup line on another player that begins with “Would you like your receipt?”
+Award the prize for the most suspicious smile of the night. Present the evidence that convinced you.
+Tell the story of a disastrous date that went perfectly until the waiter brought a shovel.
+Slow dance for 20 seconds with an imaginary partner who keeps stepping on your toes.
+Trace a word you'd find in a love note in the air. The player on your right gets one guess.
+Confess a fictional crush on a supermarket mascot. Explain its irresistible appeal.
+Give a cushion a massage after its disastrous date and whisper some reassuring advice to it.
+Hold eye contact with a volunteer for ten seconds while repeating “meatloaf” with a straight face.
+Describe your dream date, payable only with 64 supermarket loyalty points.
+Blow each player a kiss. Send one off course and apologize to the piece of furniture it hit.
+Invent a romantic gesture so over the top it needs a city permit. Act out applying for it.
+Say “Your package is out for delivery” as if you were finally confessing your love.
+Invent the first thing that makes you fall in love. It has to be something from the frozen food aisle.
+~ Until your next turn, blow a kiss at the ceiling whenever you hear your name.
+Sing one line of a love song to the player on your left as if they'd just saved your grilled cheese.
+Give the sports commentary for an imaginary kiss that wins the final after a replay review.
+Declare your love for an object in the room. Then accuse another object of sending it flowers.
+Invite the player across from you to dinner. Sell them on your imaginary restaurant's luxury patio overlooking a highway exit.
+Wink at everyone in turn, gradually going from movie star to someone with an eyelash in their eye.
+Give the player across from you the nicest compliment you could give a toaster.
+Describe your ideal type in three words. One has to be “crunchy.” Explain just that one.
+Act out blushing on a first date when someone compliments your ZIP code.
+Do a sultry runway walk as if you were wearing diving flippers.
+Read an imaginary romantic text you just sent to your building manager by mistake. Then read their reply.
+Whisper a player's name as if it were the name of a luxury perfume that smells of fried onions.
+Invent the weirdest place to kiss someone. Describe it in a five-star review.
+Blow a kiss at an imaginary royal's hand from afar. Apologize for getting the wrong hand.
+Brag to another player about a made-up talent. Then demonstrate it when you find out they have a stopwatch.
+Show how you'd flirt if you were a traffic officer who could only tell people what was prohibited.
+Invent a song title for a fictional crush. Sing its chorus like a cartoon theme song.
+Serenade the player next to you for ten seconds as if you were asking them to turn the music down.
+Tell the story of a wild thing you did for love. Start with “I persuaded four pigeons.”
+Describe your imaginary first love as if you'd just found their listing on a secondhand website.
+Style an imaginary wig and promise that with hair like that it could win anyone over.
+Pick the best-dressed player for a date on Mars. Explain what detail of their outfit will impress the aliens.
+Make up a romantic disaster that starts with a rose and ends with a parking ticket.
+Recite “toilet paper, chickpeas, toothpaste” like the last three lines of a love poem.
+Propose marriage to a robot vacuum. Work “even under the couch” into your vows.
+You're on a blind date with a ghost. Complain to the waiter that your date only ordered water.
+Sell an engagement ring made of pasta as if it were a million-dollar jewel.
+Randomly assign two volunteers to make wind and thunder sounds. Then declare your love in their storm.
+Explain to your crush why you showed up dressed as a salmon. Blame autocorrect.
+Give the weather report for the end of a dinner date. Forecast a chance of tiramisu showers.
+Mime a romantic stroll while desperately trying to shake a pebble out of your shoe.
+Leave one last voice message for your parrot ex who keeps repeating your old pickup line.
+Make up a wedding toast for a couple who met fighting over the last shopping cart.
+Take ten seconds to explain how one sock could ruin a fictional couple's honeymoon.
+Pick up an object and use it as a microphone to ask someone on a second date at a teddy bear emergency room.
+You're a lawyer called in to divide the last slice of pizza between two exes. Read the ruling out loud.
+Recite a soap opera confrontation after discovering your secret love puts ketchup on pasta.
+Ask someone to dance in the voice of an automated phone menu. Give them two options to choose from.
+Ask a volunteer to play the waiter. Order something to share that's obviously impossible to split.
+Mime trying to retrieve a love note from inside your shoe without anyone at the party noticing.
+Advertise a perfume for anyone trying to seduce the regulars at a hardware store.
+Enunciate every syllable of a love confession like a speech coach. End with “casserole.”
+Ask to borrow a sweater in the tone of someone negotiating a divorce settlement.
+You're a wedding DJ. Announce that the first dance will be guided by the GPS voice.
+Make a station announcement for someone who missed their train and the love of their life on the same platform.
+Improvise a farewell speech for someone who's just been dumped for their own cardboard cutout.
+Ask a volunteer to name an animal. Make them a romantic proposal using only that animal's sounds.
+Describe the home you and your crush will share to a real estate agent. Insist on two ovens and zero doors.
+Pitch a crash course in seductive looks. Demonstrate the beginner move and the one that gives you a cramp.
+Tell how two rivals fall in love during a reverse parking contest in just three lines.
+Try to win back an imaginary ex by offering a loyalty card to stamp on every date.
+Read the card on a bouquet from three admirers who had to split the cost.
+Invent a prenup for two roommates. One clause must be about pizza crusts.
+~ Until your next turn, whenever someone laughs, say “I'll take that as a yes” and bow.
+You're at your wedding reception. Introduce the best man as the only person who can open a pickle jar.
+Act out a lover calling up to a balcony, but every line has to be a complaint about dripping laundry.
+You got a love letter by mistake. It was meant for the building's intercom. Read the most passionate bit.
+Show three ways to hide your disappointment when your crush introduces you as “the Wi-Fi person.”
+Throw a jealous fit because your date looked at the dessert menu for too long.
+Pretend to get a call from your future self in the middle of a date. They're begging you not to order the soup.
+Confess your love for electricity when the lights come back on after a blackout. Act out the exact moment they come on.
+Improvise a song for someone who ate all the breadsticks before their date arrived.
+Ask the moon to save your seat at a romantic dinner. Tell it how to handle things if your crush shows up.
+Hold a press conference to explain why you threw a bouquet of celery at your wedding.
+Mime drawing a heart in the sand, then realizing you've drawn an arrow to the bathroom.
+Propose to a cactus who's asked for more space. Give the cactus's answer too.
+Two toads meet on a dating app. Perform each one's opening line.
+Pretend to record a romance audiobook for someone assembling a nightstand. Read two instructions with feeling.
+Tell an imaginary dog you're marrying its favorite person. Propose a fair way to split the couch.
+Challenge a volunteer to say “goodnight” more seductively than you. Both of you have fake hiccups.
+Try to win back an alarm clock after cheating on it with the snooze button.
+You're a detective who suspects a scented candle. Question it about what happened at that candlelit dinner.
+Ask a volunteer to name a vegetable. Work it into your wedding vows without laughing.
+Say “I've always loved you” in the tone of someone who just found a coin in a shopping cart.
+Say “I brought you dessert” three times. First you're in love, then you're terrified, then you've already eaten it.
+Explain to a hamster how to survive a first date. Your most important tip has to involve its wheel.
+You and a volunteer are two elevators in love. In three lines total, pick a floor to meet on.
+Explain why your ideal partner needs to know how to fold a fitted sheet. Insist it's a matter of the heart.
+Accept an imaginary bouquet, sniff it, and discover it smells like spaghetti sauce. Try to react with grace.
+Write your fictional crush's first initial in the air with your elbow. The group gets one guess.
+Play a travel agent selling a luxury honeymoon at a highway rest stop. Describe the room-service breakfast.
+Beg your passport photo to look more seductive. Then make the face it pulls to get back at you.
+Do a little victory dance over what looks like a love text. Freeze when you realize it's a reminder from the dentist.
+Play Cupid on your first day at work. Your arrows make everyone fall in love with the same sandwich.
+Write an ad for singles' rooms in a haunted castle. Promise that the ghosts know how to keep the spark alive.
+In ten seconds, play out an argument between a mermaid and her boyfriend who can't blow heart-shaped bubbles.
+Strike a cover pose for the romance novel “The Duke and the Air Fryer.” Hold it for five seconds.
+Improvise a voicemail asking your fairy godmother for a lift home after an awkward date.
+Convince a dragon to pause your first date while you change the smoke detector battery.
+Flirt with an imaginary gorilla by pretending to groom yourself. Stop when you find something and try to salvage the date.
+Say “I booked for two” in the innocent voice of someone who forgot they were going on a triple date.
+Open an imaginary door for your crush as if they're famous. Make up a paparazzi question.
+Make a grocery store announcement asking your crush to return to checkout three. Tell them what you did with their oranges.
+Explain to a clown why you returned all their gifts except the rubber chicken.
+Act out your reaction when the person of your dreams kneels in front of you just to tie their shoe.
+Mime walking hand in hand with an imaginary crush on a sidewalk that suddenly ends.
+Declare your love while holding your nose as if you're also trying to work out what's making that smell.
+Apologize to a piano for how you behaved during last night's duet. Give your side of the story about the F-sharp.
+Invent the fine print for a kiss voucher. Read out its most ridiculous exclusion.
+Sell a volunteer the right to name the hero of your romance novel. Take whatever name they give you and read the opening line.
+~ Until your next turn, whenever someone claps, put a hand on your heart and say “Was that for me?”
+Interview the inventor of the cheek kiss. Ask why nobody knows which side to start on.
+Use a finger as a microphone and report live as two exes accidentally pick the same karaoke song.
+You're a talking horoscope. Predict that love will bloom when someone puts a fresh bag in the trash can.
+Invent a couples' costume for a post-office-themed wedding. Mime the part of the costume that keeps jamming.
+Tell an imaginary waiter that your table is wobbling, and since you're on a date it could at least pick the music.
+You've just been dumped via crossword. Read the clue for seven down and realize what's happening.
+Film a pretend apology video for stealing all the fries on a first date. Announce how you'll make amends.
+Recover your flirty expression after your imaginary chair makes an embarrassing noise.
+Explain to the group why your lucky charm for dates is a potato peeler.
+Invent the dating app notification you get when you match perfectly with your printer.
+Demonstrate how to shuffle down the aisle in wedding clothes with your shoes tied together.
+Review an underwater candlelit dinner. Explain why you deducted a star from the pufferfish waiter.
+Show how a robot tries to flirt on 2% battery.
+Play both sides of a goodbye after two thieves realize they've spent the date stealing the same wallet back and forth.
+Play a virtual assistant searching for the most romantic restaurant accessible by tractor.
+Discover that your crush got you a goldfish for your anniversary. Improvise a solemn welcome speech.
+Pick two objects in the room and tell how they met at a party neither was invited to.
+Play a food critic reviewing the fictional kiss at the end of a romantic movie.
+Console a pair of trousers after their first date asked them to be “less casual.”
+Improvise a rom-com trailer about two leads who only get to talk at the fish counter.
+Give an imaginary chair such a good compliment that the table ought to get jealous.
+Pretend to be a grandparent telling how a bingo mix-up landed you the love of your life.
+Mime getting ready for a movie kiss while struggling to unfasten a motorcycle helmet.
+Invent three dishes for a wedding buffet made entirely of potatoes.
+You're a magician who planned to bring out two pigeons on a date. Two postal workers have arrived instead. Salvage the surprise.
+Propose a hostage exchange between two exes: the hoodie for the streaming password.
+Invent the little love story a chef tells to sell yesterday's soup.
+Confess your love in the voice of an aerobics instructor. Count to four before getting to the point.
+Take three steps toward an imaginary altar, each with a different attitude. The group picks which one looked like an escape.
+Improvise an argument between newlyweds who both swapped their wedding cake for a surprise. The surprises are identical.
+Act out your imaginary crush arriving late to your dream date. Give their excuse and involve a riding mower.
+Name a soccer team made up entirely of exes. Perform their stadium chant for ten seconds.
+Ask a volunteer to honk whenever you say “my love.” Confess your love in three sentences, using “my love” in every one.
+You're on a fancy date and the waiter brings you a menu for dogs. Pretend you're thrilled and order two courses.
+Ask a volunteer to play a sommelier. Pretend to taste a glass of water and tell them what year you fell in love.
+Invent the dating app username a vampire would pick. Introduce yourself with it and name one food you never eat.
+Mime the thrill when your crush texts “I love you,” then the letdown when they add “in this photo. Who does your hair?”
+Call customer service because love at first sight only lasted five seconds. Ask for a refund.
+Mime almost kissing the wrong person under the mistletoe, then catching yourself because you recognized the sweater.
+Act out finding a love letter inside a croissant. Read it while pretending your mouth is full.
+Convince us that “I got the keys” is the most romantic line in movie history. Perform the one-line scene.
+Give a ten-second preview of your soap opera. The twist: the bride and groom have booked two different gyms for the wedding.
+You're a personal trainer for broken hearts. Teach two exercises for getting over a crush gone wrong.
+Ask a volunteer for a word that makes them hungry. Use it in an inscription on a ring.
+Sell two newlyweds the hotel's last umbrella. Explain why it only opens when someone declares their love.
+Act out a miniseries in three poses: meeting at the market, kissing at the market, arguing over who forgot to return the cart.
+Ask someone out in the voice of an auctioneer. Sell at the first imaginary bid.
+Play a romance between two neighbors talking through a paper-thin wall. Do the voice of the previous tenant too.
+You're at a wedding and discover each table is named after an ex. Announce your table with perfect professionalism.
+Send a kiss in slow motion. Stop it halfway and explain that you've forgotten where it was meant to go.
+Play an art critic examining a heart drawn on a fogged-up window. Explain why the signature is worth more than the artwork.
+Invent a job for an octopus to list on its dating profile. Describe what it does with at least three of its arms.
+Tell an imaginary suitor your heart is only open from 8:30 to noon. Then announce the strike.
+Show off the last love letter left at a flea market. Explain why everyone has brought it back.
+Say something sweet to an imaginary coffee. Then give it a dirty look when you realize it's decaf.
+Call a family meeting to announce that you're marrying your one remaining vacation day in December.
+Read a romantic fortune cookie prediction, then complain because the back asks you to pay a cover charge.
+Act out trying to leave a couples' chat but hitting the wrong button. React when you discover what you pressed.
+Tell the three-line story of a first date between a ticket inspector and someone who nervously validated three tickets.
+Mime two people trying to share one umbrella at a romantic picnic. One has just dropped a pickle.
+Host a dating show for two neighbors who fought over the same parking spot. Reveal the prize of the night.
+Make up a convincing pickup line containing the words “application form.”
+Give an imaginary mime two instructions for getting ready for a romantic dinner. Then play the mime misinterpreting them.
+Improvise a love scene at the laundromat. You've just realized both of you are reaching for the same sock.
+Ask a volunteer to play a judge. Defend your decision to check “maybe” on the “will you marry me?” form.
+Mime trying to cut a heart-shaped cake into two identical halves while your date watches in silence.
+Give the mayor's speech unveiling the first bench designed for exes who prefer to sit far apart.
+Read the care label on a first-date shirt. Explain what happens if you put it on the delicate feelings cycle.
+Take two steps like you're about to meet a secret love and two like you've just remembered you left the oven on.
+Describe the perfect date for a pirate afraid of seagulls. Mime getting dolled up beforehand.
+Act out discovering that your secret crush made you a mixtape entirely of TV news theme songs.
+You're on a date with someone who claims they can talk to cacti. Ask them to translate a rude remark from the one on the table.
+Try to flirt by reading an appliance label. Take a dramatic pause before revealing its wattage.
+Announce a broken heart found at the bus stop. Explain who it belongs to based on an absurd clue.
+In a documentary narrator voice, explain what a human in love does when faced with the last nugget.
+Someone painted a portrait of your date as a pear. Give the painter a heartfelt compliment.
+~ Until your next turn, whenever someone says “yes,” look around and ask “Where's the ring?”
+Open an imaginary anniversary gift. Inside is a smaller box, then another one, then a single potato chip.
+Give a chipped mug a tearful goodbye, then take it back because it's the only mug that fits in the microwave.
+Act out a scene where the person at the door seems ready to confess their love but just wants their colander back.
+Do two voices for two dates you booked at the same table. Explain to both why you brought them the same gift.
+End a romance novel with “And from that day on, there were always three ice cream sundaes.” Supply the line that comes right before it.
+Ask the player on your right to make a doorbell sound three times. Each time, give your imaginary date a bigger welcome than before.

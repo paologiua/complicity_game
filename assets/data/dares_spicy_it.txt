@@ -1,40 +1,200 @@
-Fai il tuo sguardo più seducente a un giocatore scelto dagli avversari
-Sussurra un complimento all'orecchio di chi sta alla tua destra
-Racconta il tuo primo bacio
-Fai la tua migliore frase da rimorchio a un avversario
-Rivela chi in questa stanza ha il sorriso più bello
-Racconta l'appuntamento più disastroso che hai avuto
-Balla un lento di 20 secondi con un giocatore scelto dagli avversari
-Scrivi col dito una parola sulla schiena di un giocatore: deve indovinarla
-Rivela la tua cotta più imbarazzante
-Fai un massaggio alle spalle di 30 secondi a chi sta alla tua sinistra
-Guarda negli occhi un giocatore per 20 secondi senza ridere
-Descrivi il tuo appuntamento ideale
-Manda un bacio volante a ogni giocatore, uno per uno
-Rivela la cosa più romantica che hai fatto per qualcuno
-Leggi l'ultimo messaggio che hai inviato con voce sensuale
-Rivela cosa noti per prima in una persona che ti piace
-~ Tieni per mano chi sta alla tua destra fino al tuo prossimo turno
-Dedica una canzone d'amore a un giocatore e cantane un verso
-Rivela qual è stato il tuo bacio più bello
-Fai una dichiarazione d'amore teatrale a un oggetto nella stanza
-Rivela chi in questa stanza porteresti a cena fuori
-Fai l'occhiolino a ogni giocatore, uno per uno
-Racconta il complimento più bello che ti hanno fatto
-Descrivi il tuo tipo ideale in tre parole
-Rivela cosa ti fa arrossire più di tutto
-Fai una sfilata sexy da un lato all'altro della stanza
-Racconta il messaggio più imbarazzante che hai inviato per sbaglio
-Sussurra il nome di un giocatore con la voce più sensuale che hai
-Rivela qual è il posto più strano in cui hai dato un bacio
-Fai un baciamano a un giocatore scelto dagli avversari
-Racconta la bugia più grossa che hai detto per fare colpo
-Imita come ci provi quando qualcuno ti piace
-Rivela una canzone che ti fa pensare a una persona speciale
-Fai una serenata di dieci secondi a un avversario
-Rivela qual è la cosa più pazza che hai fatto per amore
-Descrivi il tuo primo amore senza dire il nome
-Accarezza i capelli di chi sta alla tua sinistra per dieci secondi
-Rivela chi in questa stanza si veste meglio
-Racconta la figuraccia peggiore fatta davanti a chi ti piaceva
-Leggi ad alta voce la lista della spesa come fosse una poesia d'amore
+Lancia il tuo sguardo più seducente a un giocatore scelto dal gruppo, poi manda tutto all'aria con un finto starnuto.
+Sussurra alla persona alla tua destra un complimento che starebbe bene sulla confezione di un detersivo.
+Inventa il racconto di un primo bacio interrotto dall'allarme antifumo. Fai anche l'allarme.
+Prova a rimorchiare un giocatore con una frase che cominci con «Lo scontrino lo vuole?».
+Consegna il premio per il sorriso più sospetto della serata. Presenta la prova che ti ha convinto.
+Racconta un appuntamento disastroso andato benissimo fino a quando il cameriere ha portato una pala.
+Balla un lento di 20 secondi con un partner immaginario che continua a pestarti i piedi.
+Scrivi in aria una parola da bigliettino d'amore. La persona alla tua destra ha un tentativo per indovinarla.
+Confessa una cotta immaginaria per la mascotte di un supermercato. Descrivi il suo fascino irresistibile.
+Fai un massaggio a un cuscino dopo il suo appuntamento disastroso e sussurragli un consiglio rassicurante.
+Tieni lo sguardo di un volontario per dieci secondi mentre ripeti «polpettone» con la massima serietà.
+Descrivi l'appuntamento dei tuoi sogni, pagabile soltanto con 64 punti del supermercato.
+Manda un bacio volante a ogni giocatore. Fanne atterrare uno fuori bersaglio e chiedi scusa al mobile colpito.
+Inventa un gesto romantico così esagerato che per farlo serve un permesso del Comune. Mima la richiesta allo sportello.
+Recita «Il tuo pacco è in consegna» come se stessi finalmente confessando il tuo amore.
+Inventa il primo dettaglio che ti fa innamorare. Dev'essere qualcosa che si può trovare nel reparto surgelati.
+~ Fino al prossimo turno, ogni volta che senti il tuo nome manda un bacio volante al soffitto.
+Dedica un verso d'amore alla persona alla tua sinistra. Cantalo come se avesse appena salvato la tua piadina.
+Dai la telecronaca di un bacio immaginario che vince la finale grazie al replay.
+Dichiara il tuo amore a un oggetto nella stanza. Poi accusa un altro oggetto di avergli mandato dei fiori.
+Invita a cena chi hai di fronte. Vendi il tuo ristorante immaginario come se i dehors sullo svincolo fossero un lusso.
+Fai l'occhiolino a tutti, uno alla volta, passando da star del cinema a persona con una ciglia nell'occhio.
+Fai a chi hai davanti il complimento più gentile che si possa fare a un tostapane.
+Descrivi il tuo tipo ideale in tre parole. Una dev'essere «croccante». Poi spiega solo quella.
+Mima il momento in cui arrossisci dopo che al primo appuntamento ti fanno un complimento per il tuo codice fiscale.
+Fai una sfilata sexy immaginando di indossare delle pinne da sub.
+Leggi un messaggio romantico inventato che hai appena mandato per sbaglio all'amministratore del condominio. Poi leggine la risposta.
+Sussurra il nome di un giocatore come se fosse il nuovo profumo di lusso all'aroma di cipolla fritta.
+Inventa il posto più strano dove dare un bacio. Descrivilo come una recensione da cinque stelle.
+Fai un baciamano a distanza a un re o a una regina immaginaria. Porgi le tue scuse perché hai sbagliato mano.
+Vantati con un giocatore di un talento immaginario. Poi esibisciti quando scopri che ha un cronometro.
+Mostra come ci proveresti se fossi un vigile urbano che può parlare solo per divieti.
+Inventa il titolo di una canzone per una cotta immaginaria. Cantane il ritornello come una sigla dei cartoni.
+Fai una serenata di dieci secondi al tuo vicino di posto come se gli chiedessi di abbassare il volume.
+Racconta un'impresa folle compiuta per amore. Comincia con «Ho convinto quattro piccioni».
+Descrivi il tuo primo amore immaginario come se avessi appena ritrovato il suo annuncio su un sito dell'usato.
+Fai una piega a una parrucca immaginaria e promettile che con quei capelli conquisterà chiunque.
+Eleggi il giocatore vestito meglio per un appuntamento su Marte. Spiega quale dettaglio dell'abito conquisterà gli alieni.
+Racconta una figuraccia romantica inventata che inizia con una rosa e finisce con una multa per divieto di sosta.
+Recita «carta igienica, ceci, dentifricio» come gli ultimi tre versi di una poesia d'amore.
+Fai una proposta di matrimonio a un robot aspirapolvere. Inserisci nelle promesse la frase «anche sotto il divano».
+Sei a un appuntamento al buio con un fantasma. Lamentati con il cameriere perché ha ordinato solo acqua.
+Vendi un anello di fidanzamento fatto di pasta come se fosse un gioiello da un milione di euro.
+Tira a sorte chi fa il vento e chi fa il tuono con due volontari. Poi dichiara il tuo amore sotto il loro temporale.
+Spiega alla tua cotta perché ti sei presentato all'appuntamento vestito da salmone. Dai la colpa alla correzione automatica.
+Fai il servizio meteo del dopocena di un appuntamento. Annuncia la possibilità di rovesci di tiramisù.
+Mima una passeggiata romantica durante la quale cerchi disperatamente di scrollarti un sassolino dalla scarpa.
+Lascia un ultimo vocale al tuo ex, un pappagallo che continua a ripetere la tua vecchia frase da rimorchio.
+Inventa un brindisi per due sposi che si sono conosciuti litigando per l'ultimo carrello del supermercato.
+Spiega in dieci secondi come un solo calzino possa rovinare la luna di miele di una coppia immaginaria.
+Prendi un oggetto a portata di mano. Usalo come microfono per chiedere a qualcuno se accetta un secondo appuntamento al pronto soccorso dei peluche.
+Sei un notaio chiamato a dividere l'ultima fetta di pizza tra due ex. Leggi ad alta voce il verdetto.
+Scena da telenovela: scopri che il tuo amore segreto mette il ketchup sulla pasta. Affrontalo.
+Invita qualcuno a ballare parlando come una segreteria telefonica. Offri due opzioni da selezionare.
+Dai a un volontario il ruolo del cameriere. Ordina un piatto da dividere che sia palesemente impossibile da dividere.
+Mima il tentativo di sfilare un biglietto d'amore dal fondo di una scarpa senza farti vedere alla festa.
+Fai la pubblicità di un profumo per chi vuole conquistare chiunque frequenti una ferramenta.
+Fai una dichiarazione d'amore scandendo ogni sillaba come un insegnante di dizione. Finisci con «pasticcio».
+Chiedi in prestito un maglione con il tono di chi sta negoziando le condizioni del divorzio.
+Sei il DJ di un matrimonio. Annuncia che il primo ballo sarà guidato dalla voce del navigatore.
+Fai l'annuncio alla stazione per chi ha perso il treno e l'amore della sua vita sullo stesso binario.
+Improvvisa il discorso d'addio di chi è stato lasciato per il suo sosia di cartone.
+Chiedi a un volontario di scegliere un animale. Fagli una proposta romantica usando solo i versi di quell'animale.
+Descrivi a un agente immobiliare la casa che sogni di condividere con la tua cotta. Pretendi due forni e zero porte.
+Promuovi un corso lampo di sguardi seducenti. Mostra il movimento per principianti e quello che fa scattare un crampo.
+Racconta in tre battute come due rivali si innamorano durante una gara di parcheggio in retromarcia.
+Prova a ricominciare con un ex immaginario offrendo una tessera fedeltà da timbrare a ogni appuntamento.
+Leggi il biglietto di un mazzo di fiori spedito da tre pretendenti. Hanno fatto colletta.
+Inventa il contratto prematrimoniale di due coinquilini. Una clausola deve riguardare le croste della pizza.
+~ Fino al prossimo turno, ogni volta che qualcuno ride rispondi «Lo prendo come un sì» e fai un inchino.
+Sei al ricevimento del tuo matrimonio. Presenta il testimone come l'unica persona che sa aprire un barattolo di sottaceti.
+Imita il classico saluto al balcone tra innamorati, ma ogni frase dev'essere una lamentela per il bucato che gocciola.
+Hai ricevuto una lettera d'amore per errore. È destinata al citofono. Leggi il passaggio più appassionato.
+Mostra tre modi di nascondere la delusione quando la tua cotta ti presenta come «quello del Wi-Fi».
+Fai una scenata di gelosia perché il tuo appuntamento ha guardato troppo a lungo il menu dei dolci.
+Fingi di ricevere una telefonata dalla tua versione futura durante un appuntamento. Ti prega di non ordinare la zuppa.
+Dichiara il tuo amore all'elettricità appena torna la luce dopo un blackout. Mima anche il momento della riaccensione.
+Improvvisa una canzone per chi a un appuntamento si è mangiato tutti i grissini prima che l'altra persona arrivasse.
+Chiedi alla Luna di tenerti il posto a una cena romantica. Descrivi come deve cavarsela se arriva la tua cotta.
+Convoca una conferenza stampa per chiarire perché al matrimonio hai lanciato un mazzo di sedano.
+Fai il mimo di chi disegna un cuore sulla sabbia e poi si accorge che è una freccia verso il bagno.
+Fai una proposta di matrimonio a un cactus che ha chiesto più spazio. Fai anche la risposta del cactus.
+Due rospi si incontrano su un'app di appuntamenti. Recita la prima battuta di ognuno.
+Registra per finta un audiolibro romantico per chi sta montando un comodino. Leggi due istruzioni con trasporto.
+Spiega a un cane immaginario che stai per sposare la sua persona preferita. Proponigli come dividervi il divano.
+Sfida un volontario a chi dice «buonanotte» nel modo più seducente. Avete entrambi il singhiozzo finto.
+Prova a riconquistare una sveglia dopo averla tradita con il tasto «rimanda».
+Sei un detective che sospetta di una candela profumata. Interrogala su quella sera a lume di candela.
+Chiedi a un volontario di nominare una verdura. Aggiungila alle tue promesse di nozze senza ridere.
+Di' «Ti ho sempre amato» con il tono di chi ha appena trovato una monetina nel carrello.
+Ripeti «Ti ho portato il dolce» tre volte. La prima sei innamorato, la seconda hai paura, la terza l'hai già mangiato.
+Spiega a un criceto come si sopravvive a un primo appuntamento. Il consiglio più importante deve riguardare la ruota.
+Tu e un volontario siete due ascensori innamorati. In tre battute totali decidete a che piano vedervi.
+Spiega a qualcuno perché il tuo partner ideale deve saper piegare un lenzuolo con gli angoli. Sostieni che è una questione di cuore.
+Ricevi un mazzo di fiori immaginario, annusalo e scopri che sa di ragù. Reagisci cercando di essere elegante.
+Scrivi in aria con il gomito l'iniziale della tua cotta immaginaria. Il gruppo ha un tentativo per indovinarla.
+Fai l'agente di viaggi che vende una luna di miele di lusso in un autogrill. Descrivi la colazione in camera.
+Implora una fototessera di te stesso di fare una faccia più seducente. Poi fai la faccia che imita per vendicarsi.
+Fai un balletto di gioia per un finto messaggio d'amore. Fermati di colpo quando ti accorgi che è una notifica del dentista.
+Interpreta un cupido al primo giorno di lavoro. Le tue frecce fanno innamorare tutti dello stesso panino.
+Inventati un annuncio per camere singole in un castello infestato. Prometti che i fantasmi sanno tenere accesa la scintilla.
+Racconta in dieci secondi il litigio tra una sirena e il suo fidanzato perché lui non sa fare le bolle a forma di cuore.
+Scegli una posa da copertina per il romanzo «Il duca e la friggitrice ad aria». Sfoggiala per cinque secondi.
+Improvvisa il messaggio che lasci a una fata madrina per chiederle un passaggio a casa dopo un appuntamento imbarazzante.
+Convinci un drago a sospendere il primo appuntamento mentre cambi la batteria del rilevatore di fumo.
+Corteggia un gorilla immaginario fingendo di spulciarti. Fermati quando trovi qualcosa e pensa a come salvare la serata.
+Di' «Ho prenotato per due» con il tono innocente di chi si è dimenticato di essere a un triplo appuntamento.
+Apri una porta immaginaria alla tua cotta trattandola come una celebrità. Improvvisa una domanda da paparazzo.
+Fai un annuncio al supermercato per richiamare la tua cotta alla cassa tre. Dille cosa hai fatto con le sue arance.
+Spiega a un clown perché gli hai restituito tutti i regali tranne il pollo di gomma.
+Mostra la tua reazione se la persona dei tuoi sogni si inginocchia davanti a te soltanto per allacciarsi la scarpa.
+Mima una passeggiata mano nella mano con la tua cotta immaginaria su un marciapiede che finisce all'improvviso.
+Fai una dichiarazione d'amore tenendoti il naso come se stessi anche cercando di capire da dove venga la puzza.
+Chiedi scusa a un pianoforte per come ti sei comportato al duetto di ieri sera. Dai la tua versione del fa diesis.
+Inventa il testo di un buono per un bacio con le condizioni scritte in piccolo. Leggi ad alta voce l'esclusione più assurda.
+Vendi a un volontario il diritto di nominare il protagonista del tuo romanzo rosa. Accetta qualunque nome e leggine la prima frase.
+~ Fino al prossimo turno, ogni volta che qualcuno batte le mani metti una mano sul cuore e di' «Era per me?».
+Fai un'intervista immaginaria alla persona che ha inventato il bacio sulla guancia. Chiedile perché nessuno sa da che lato cominciare.
+Usa un dito come microfono e trasmetti in diretta il momento in cui due ex scelgono per sbaglio la stessa canzone al karaoke.
+Sei un oroscopo parlante. Avvisa il gruppo che l'amore sboccerà se qualcuno mette il sacchetto nuovo nel cestino.
+Inventati un costume di coppia per un matrimonio a tema ufficio postale. Mima la parte del costume che si inceppa.
+Spiega a un cameriere immaginario che il tavolo balla e, visto che siete a un appuntamento, chiedigli almeno di scegliere la musica.
+Sei appena stato lasciato con un cruciverba. Leggi la definizione alla voce «sette verticale» e capisci cosa sta succedendo.
+Fai un finto video di scuse per aver rubato tutte le patatine al primo appuntamento. Annuncia come ti farai perdonare.
+Prova a ricomporre la tua faccia da flirt dopo che la tua sedia immaginaria ha fatto un rumore imbarazzante.
+Spiega al gruppo perché il tuo amuleto portafortuna per gli appuntamenti è un pelapatate.
+Inventa il messaggio che compare sull'app di incontri quando fai coppia perfetta con la tua stampante.
+Dimostra come trascinarsi verso l'altare in abito da sposa o da sposo con le scarpe allacciate tra loro.
+Fai la recensione di una cena romantica sott'acqua. Spiega perché hai tolto una stella al cameriere pesce palla.
+Mostra come un robot provi a fare colpo mentre gli resta il 2% di batteria.
+Inventa il saluto di fine appuntamento di due ladri che scoprono di aver passato la serata a rubarsi lo stesso portafoglio.
+Fai l'assistente virtuale che deve trovare il ristorante più romantico dove si può andare in trattore.
+Scopri che la tua cotta ti ha regalato un pesce rosso per il vostro anniversario. Improvvisa un discorso di benvenuto solenne.
+Scegli due oggetti nella stanza e racconta come si sono conosciuti a una festa in cui nessuno dei due era invitato.
+Fai il critico gastronomico che recensisce il bacio immaginario con cui finisce un film romantico.
+Consola un paio di pantaloni dopo che al primo appuntamento gli hanno chiesto di essere «meno casual».
+Improvvisa il trailer di un film romantico in cui i due protagonisti riescono a parlarsi solo al banco del pesce.
+Fai a una sedia immaginaria un complimento talmente bello che il tavolo dovrebbe ingelosirsi.
+Fingi di essere un nonno che racconta come ha conquistato il suo grande amore grazie a un errore al bingo.
+Mima chi sta per ricevere un bacio da film ma deve prima togliersi un casco da motociclista che non si slaccia.
+Inventati tre opzioni per un buffet di nozze composto esclusivamente da patate.
+Sei un mago che ha preparato due piccioni per un appuntamento. Ti sono appena arrivati due postini. Cerca di salvare la sorpresa.
+Proponi uno scambio di ostaggi tra due ex: la felpa in cambio della password di un servizio di streaming.
+Inventati la storiella romantica che uno chef racconta per vendere la zuppa di ieri.
+Fai una dichiarazione d'amore con la voce di un istruttore di aerobica. Conta fino a quattro prima di arrivare al dunque.
+Fai tre passi verso l'altare immaginario con tre atteggiamenti diversi. Il gruppo decide quale sembrava la fuga.
+Improvvisa il litigio di due sposi che hanno entrambi sostituito la torta nuziale con una sorpresa. Le sorprese sono identiche.
+Fai arrivare in ritardo la tua cotta immaginaria all'appuntamento dei vostri sogni. Fai anche la sua scusa, tirando in ballo un trattorino.
+Inventa il nome di una squadra di calcio composta solo da ex. Fai il loro coro da stadio per dieci secondi.
+Ogni volta che dici «amore mio», un volontario fa il verso di un clacson. Prova a dichiararti in tre frasi e di' «amore mio» in tutte e tre.
+Sei a una cena galante e il cameriere ti porta un menù per cani. Fingiti entusiasta e ordina due portate.
+Chiedi a un volontario di interpretare un sommelier. Assaggia per finta un bicchiere d'acqua e digli in che annata ti sei innamorato.
+Inventa il nome da app di incontri che sceglierebbe un vampiro. Presentati con quel nome e nomina un unico cibo che non mangi.
+Mima l'emozione di quando la tua cotta scrive «Ti amo», poi la delusione quando aggiunge «in questa foto, chi ti ha fatto i capelli?».
+Fai una chiamata al servizio clienti perché l'amore a prima vista è durato solo cinque secondi. Chiedi un rimborso.
+Fai il mimo di chi sta per baciare la persona sbagliata sotto il vischio, poi si salva perché ha riconosciuto il maglione.
+Interpreta chi ha appena trovato una lettera d'amore dentro un cornetto. Leggila mentre fingi di avere la bocca piena.
+Convincici che «Ho preso le chiavi» è la battuta più romantica della storia del cinema. Recita la scena in una sola frase.
+Improvvisa dieci secondi di anticipazioni della tua soap opera. Il colpo di scena: gli sposi hanno prenotato due palestre diverse per le nozze.
+Sei il personal trainer del cuore. Insegna due esercizi per riprendersi da una cotta andata male.
+Chiedi a un volontario una parola che fa venire fame. Usala per inventare l'iscrizione di un anello.
+Vendi a due novelli sposi l'ultimo ombrello dell'albergo. Spiega perché si apre solo con una dichiarazione d'amore.
+Improvvisa una miniserie in tre pose: incontro al mercato, bacio al mercato, litigio perché uno dei due non ha riportato il carrello.
+Invita qualcuno a uscire con la cadenza di un'asta. Chiudi la vendita alla prima offerta immaginaria.
+Riproponi una scena romantica tra due vicini che si parlano attraverso un muro sottilissimo. Fai anche la voce di chi abitava lì prima.
+Sei al ricevimento di nozze e scopri che ogni tavolo ha il nome di un ex. Annuncia il tuo tavolo in tono professionale.
+Tenta un bacio volante al rallentatore. Fermalo a metà e spiegaci che ti sei dimenticato dove doveva andare.
+Fai il critico d'arte davanti al cuore che qualcuno ha disegnato su un finestrino appannato. Spiega perché la firma vale più del quadro.
+Inventa un lavoro da mettere sul profilo di incontri di un polpo. Descrivi cosa fa con almeno tre dei suoi tentacoli.
+Spiega a un pretendente immaginario che il tuo cuore è aperto solo dalle 8:30 alle 12. Poi annuncia lo sciopero.
+Presenta l'ultima lettera d'amore rimasta a un mercatino dell'usato. Spiega perché tutti l'hanno riportata indietro.
+Di' due parole dolci a un caffè immaginario. Poi guardalo male appena capisci che è decaffeinato.
+Convoca una riunione di famiglia per comunicare che vuoi sposare il giorno di ferie rimasto a dicembre.
+Leggi una previsione romantica da un biscotto della fortuna, poi lamentati perché il retro ti chiede di pagare il coperto.
+Sei una persona che vuole lasciare una chat di coppia ma sbaglia pulsante. Mima la reazione quando scopri cosa hai premuto.
+Racconta in tre frasi il primo appuntamento fra un controllore e una persona che ha appena timbrato tre biglietti per l'agitazione.
+Mima due persone che cercano di mangiare sotto lo stesso ombrello a un picnic romantico. A una delle due è appena caduto il cetriolino.
+Fai il presentatore di un programma di appuntamenti fra due vicini che si contendevano il posto auto. Rivela il premio della serata.
+Inventati una frase da rimorchio convincente che contenga la parola «modulo».
+Dai due istruzioni a un mimo immaginario che si prepara per una cena romantica. Poi fai il mimo che le fraintende.
+Improvvisa una scena d'amore alla lavanderia a gettoni. Ti sei appena accorto che state cercando di recuperare lo stesso calzino.
+Chiedi a un volontario di fingere di essere un giudice. Difendi la tua scelta di mettere «forse» alla voce «vuoi sposarmi?».
+Mima il tentativo di tagliare una torta a forma di cuore in due metà identiche mentre l'altra persona ti osserva in silenzio.
+Fai il discorso da sindaco per inaugurare la prima panchina per ex che preferiscono sedersi lontani.
+Leggi le istruzioni d'uso di una camicia da primo appuntamento. Spiega cosa succede se la lavi con i sentimenti delicati.
+Fai due passi da chi sta per incontrare un amore segreto e due passi da chi si ricorda che ha lasciato il forno acceso.
+Descrivi l'appuntamento perfetto di un pirata che ha paura dei gabbiani. Mima come si fa bello prima di uscire.
+Interpreta il momento in cui scopri che il tuo amore segreto ti ha fatto un mix di canzoni composto solo da sigle del telegiornale.
+Sei a un appuntamento con una persona che sostiene di poter parlare coi cactus. Chiedile di tradurre un commento poco gentile di quello sul tavolo.
+Tenta di far colpo recitando la targhetta di un elettrodomestico. Fai una pausa piena di tensione prima di dire quanti watt consuma.
+Prepara un annuncio per il ritrovamento di un cuore infranto alla fermata del bus. Spiega a chi appartiene in base a un indizio assurdo.
+Spiega con voce da documentario cosa fa un essere umano quando è innamorato e si ritrova davanti all'ultima crocchetta.
+Ti hanno regalato un ritratto della persona con cui esci, dipinta come una pera. Fa' un complimento sincero al pittore.
+~ Fino al prossimo turno, ogni volta che qualcuno dice «sì», guardati intorno e chiedi «Dov'è l'anello?».
+Apri un regalo di anniversario immaginario. Dentro c'è una scatola più piccola, poi un'altra, poi una singola patatina.
+Pronuncia un addio strappalacrime a una tazza sbeccata, poi ritrattalo perché è l'unica a entrare nel microonde.
+Recita una scena in cui la persona alla porta sembra venire a dichiararsi ma vuole solo riavere il suo scolapasta.
+Fai due voci per due appuntamenti diversi che hai prenotato allo stesso tavolo. Spiega a entrambi perché gli hai portato lo stesso regalo.
+Finisci un romanzo rosa con «E da allora le coppe gelato furono sempre tre». Aggiungi la frase immediatamente precedente.
+Chi hai a destra imita un campanello tre volte. Ogni volta saluta il tuo appuntamento immaginario in modo ancora più esagerato.

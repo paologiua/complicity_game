@@ -1,40 +1,200 @@
-Bevi un sorso
-Bevi due sorsi
-Bevi un sorso con la mano che non usi mai
-Bevi un sorso senza usare le mani
-Bevi un sorso guardando negli occhi un avversario, senza ridere
-Bevi un sorso e scegli un avversario che beve con te
-Bevi un sorso insieme a tutta la tua squadra
-Brinda con la persona alla tua destra: bevete entrambi
-Brinda con la persona alla tua sinistra: bevete entrambi
-Fai un brindisi a voce alta in onore degli avversari, poi bevi
-Inventa un brindisi in rima, poi bevi un sorso
-Gli avversari decidono se bevi uno o due sorsi
-Scegli un compagno di squadra: beve lui al posto tuo
-Tira a sorte con un avversario a sasso, carta, forbice: chi perde beve
-Sfida un avversario a chi ride per ultimo: chi perde beve un sorso
-Bevi un sorso per ogni punto di vantaggio degli avversari (almeno uno)
-Bevi un sorso ogni volta che qualcuno dice il tuo nome, fino al tuo prossimo turno
-Fino al tuo prossimo turno bevi solo con il mignolo alzato
-Fino al tuo prossimo turno, prima di ogni sorso devi dire "alla salute"
-Fino al tuo prossimo turno non puoi dire "no": se lo dici, bevi
-Fino al tuo prossimo turno non puoi dire "sì": se lo dici, bevi
-Fino al tuo prossimo turno non puoi indicare nessuno: se lo fai, bevi
-Scegli una parola vietata: chi la dice prima del tuo prossimo turno beve
-Scegli un compagno di bevute: fino al tuo prossimo turno, quando beve uno beve anche l'altro
-Sei il cameriere: riempi i bicchieri di tutti, poi bevi un sorso
-Bevi un sorso e racconta la tua peggiore sbronza
-Bevi un sorso e di' qual è il tuo cocktail preferito e perché
-Di' tre bevande in cinque secondi: se non ci riesci, bevi due sorsi
-Di' cinque nomi di cocktail in dieci secondi: per ogni nome mancante, un sorso
-Conta fino a venti alternandoti con un avversario: chi sbaglia beve
-Fai indovinare una canzone canticchiandola: se nessuno indovina in dieci secondi, bevi
-Tutti alzano il bicchiere: l'ultimo a farlo beve con te
-Tutti puntano il dito su chi regge meglio l'alcol: il più votato beve con te
-Tutti quelli che portano qualcosa di nero bevono un sorso con te
-Tutti quelli più giovani di te bevono un sorso con te
-Chi ha il bicchiere più pieno beve un sorso con te
-Bevi un sorso d'acqua: stasera ti è andata bene
-Salti il sorso, ma al prossimo errore ne bevi due
-Regala il tuo sorso a un avversario a tua scelta
-Cascata: tu inizi a bere e la tua squadra ti segue, finché non ti fermi
+Brinda al tuo errore come se fosse appena diventato patrimonio dell'UNESCO. Se ti va, chiudi con un sorso di quello che hai nel bicchiere.
+Fai due mini brindisi alla stessa persona: uno da matrimonio e uno da spogliatoio.
+Alza un bicchiere immaginario con la mano che usi meno. Recita la scena al rallentatore, inciampo compreso.
+Senza usare le mani, mima un barista che scopre che il suo bicchiere parla.
+Scegli un avversario. Guardalo negli occhi e digli con voce seria: «Ho nascosto i grissini per il tuo bene».
+Invita un avversario a un brindisi immaginario. Tu sei il sindaco, l'altra persona è la statua che stai inaugurando.
+Alza un bicchiere immaginario. La tua squadra fa il rumore dei bicchieri che tintinnano, poi tutti applaudite come a teatro.
+Brinda con la persona alla tua destra usando solo versi di gabbiano.
+Brinda alla persona alla tua sinistra per un'impresa domestica inventata, tipo aver piegato un lenzuolo con gli angoli.
+Fai un brindisi agli avversari. Ringraziali per una gentilezza assurda, tipo averti prestato il loro unicorno.
+Inventa un brindisi di due versi che finisca con «patata».
+Gli avversari scelgono fra «zuppa» e «pantofole». Fai un brindisi solenne alla parola scelta.
+Passa a un compagno un bicchiere immaginario e avvertilo che dentro c'è un pesce molto permaloso.
+Gioca a sasso, carta, forbice con un avversario. Chi perde deve spiegare l'accaduto ai microfoni come dopo una finale.
+Fai una gara di serietà con un avversario: a turno dite «signor carciofo» finché uno ride. Fermatevi dopo tre tentativi a testa.
+Spiega il punteggio attuale come se fosse la previsione del tempo per domani.
+~ Fino al tuo prossimo turno, se qualcuno dice il tuo nome rispondi «Presente!» come all'appello.
+~ Fino al tuo prossimo turno, alza il mignolo ogni volta che dai una risposta, anche se hai le mani vuote.
+~ Fino al tuo prossimo turno, quando qualcuno brinda rispondi «E anche al tavolo!» con aria commossa.
+~ Fino al tuo prossimo turno, al posto di «no» rispondi «Il consiglio dei gufi ha rifiutato».
+~ Fino al tuo prossimo turno, al posto di «sì» rispondi «Approvato dal ministero dei biscotti».
+~ Fino al tuo prossimo turno, indica le persone con un solenne inchino invece che col dito.
+~ Scegli una parola comune. Fino al tuo prossimo turno, quando la senti fai «din don» come un campanello.
+~ Scegli un compagno che ci sta. Fino al tuo prossimo turno, se vi incrociate con lo sguardo fate entrambi il saluto militare.
+Fai il cameriere di un locale immaginario che serve solo aria. Chiedi al tavolo se la vuole del mare o di montagna.
+Racconta in una frase la peggiore serata della vita di un bicchiere di plastica.
+Inventa il tuo cocktail ideale con un ingrediente assurdo e spiegane il prezzo da capogiro.
+In cinque secondi, inventa tre bevande che un gatto ordinerebbe al bar.
+Inventa tre nomi da cocktail per una semplice limonata. Proclama il tuo preferito a voce da presentatore.
+Conta fino a dieci alternandoti con un avversario. Al posto del cinque e del dieci fate «glu glu».
+Canticchia un ritornello sostituendo tutte le parole con «patatina». Il tavolo prova a indovinarlo.
+Invita tutti ad alzare un bicchiere immaginario. Fai il conto alla rovescia come se il tavolo stesse per decollare.
+Il tavolo vota chi sarebbe il miglior buttafuori di un locale per criceti. Fai un brindisi alla persona eletta.
+Brinda a chi indossa qualcosa di nero come se facesse parte di un club segreto di pinguini.
+Fai un brindisi all'oggetto più nuovo che vedi. Auguragli una lunga vita e dei proprietari meno distratti.
+Commenta il bicchiere più pieno che vedi come se fosse un lago in pericolo di esondazione.
+Descrivi l'acqua del rubinetto come un sommelier. Trova un aroma assurdo e consiglia un abbinamento.
+Annuncia che ti è stato concesso il perdono dal tribunale del bar. Spiega per quale reato assurdo eri a processo.
+Servi a un avversario un cocktail immaginario. Dagli un nome da film horror e avvisa di un effetto collaterale buffo.
+Fai «plin». A giro, chi vuole copia il suono e ne aggiunge uno da bar. Fermatevi dopo un giro.
+Fai un brindisi alla porta del frigo che finge di essere chiusa. Se ti va, fai un sorso della tua bevanda in suo onore.
+Inventa il nome da rapper di un cubetto di ghiaccio e presentalo al pubblico.
+Dedica un brindisi a chi legge tutto il menu e poi ordina il solito. Se ti va, chiudi con un sorso della tua bevanda.
+Annuncia un quiz di cui conosci solo la risposta: «dodici». Assegna la vittoria alla domanda più buffa che propone il tavolo.
+Inventa il nome e il ritornello di una boy band di quattro cubetti di ghiaccio.
+Dai indicazioni per il bagno come un navigatore che vuole farti fare il giro panoramico.
+~ Fino al tuo prossimo turno, se senti la parola «gioco», aggiungi «Edizione da collezione».
+Spiega a un extraterrestre perché nei bar si lasciano le noccioline in una ciotola, come se fosse un rituale antichissimo.
+Memorizza la faccia che fa un volontario. Ricopiala aggiungendo la reazione di chi ha appena trovato una mosca immaginaria nel bicchiere.
+Fai un brindisi al nome più buffo che si possa dare a una pianta. Chiudi con un sorso facoltativo di quello che stai bevendo.
+Chiedi al tavolo quale animale raglia, asino o cavallo. Svela «asino» facendo il verso giusto.
+Recita il discorso di chi ha appena ereditato tutti i bicchieri del mondo. Fai un sorso della tua bevanda solo se ti va.
+Gioca un punto a tennis immaginario con un volontario. La pallina è un'oliva e qualcuno al tavolo fa da telecronista.
+Di' tre cose che un sottomarino potrebbe ordinare in un locale elegante.
+Riconosci alla tua bevanda il merito di averti fatto perdere con stile. Se vuoi, premiala con un sorso.
+Invita il tavolo ad aiutarti a scegliere il nome di un locale per lumache. Fai subito lo slogan per il nome vincente.
+Proponi un abbinamento per la tua bevanda scegliendo qualcosa che non si mangia. Se vuoi, assaggia un sorso per difendere la scelta.
+Sfida un volontario a fare un brindisi lungo esattamente cinque parole. Poi fanne uno tu usando le stesse parole in un altro ordine.
+Imita il rumore di un tostapane che ti applaude. Poi rispondi come se fosse una standing ovation.
+~ Fino al tuo prossimo turno, qualunque domanda ti facciano, inizia con «A nome di tutto il personale…».
+~ Fino al tuo prossimo turno, saluta ogni cambio di squadra con un «Benvenuti a bordo» da pilota d'aereo.
+Fai un brindisi al primo inventore delle sedie. Aggiungi un piccolo appunto sul suo lavoro.
+Dai a un avversario il titolo di una canzone inventata. L'avversario può cantarne la prima riga oppure darti un titolo da cantare.
+Il tavolo ti propone due nomi propri. Usali per presentare due formaggi rivali che si odiano da anni.
+Fai scegliere al tavolo fra «soldi» e «biscotti». Inventa il tasso di cambio fra i due e difendilo.
+Chiedi al tavolo quale liquido galleggia sull'altro, acqua o olio. Rivela «l'olio» come il risultato di una finale al fotofinish.
+Dai la benedizione al tuo bicchiere come un monaco che ha appena scoperto la gazzosa. Se ti va, prendine un sorso.
+Fai il commento arbitrale al VAR su un'oliva caduta nel piattino. Il verdetto dev'essere «fuorigioco».
+Fingi che il bar accetti solo biglietti del Monopoli. In una frase spiega perché non può darti il resto.
+Nomina due ingredienti da frullato e uno che appartiene a un ufficio. Un avversario prova a difendere quello d'ufficio.
+Descrivi il tuo bicchiere come un immobiliarista che vende un monolocale. Se vuoi, chiudi l'affare con un sorso della tua bevanda.
+Canta un jingle per un bar che fa pagare la musica e regala da mangiare. Se ti va, chiudi con un sorso della tua bevanda.
+Nomina due cose che si aprono e una che non si apre mai. Il tavolo deve capire quale hai inventato come trappola.
+~ Fino al tuo prossimo turno, quando una risposta è giusta, fai «ding» come un microonde.
+Tu e un volontario siete un pessimo duo da karaoke. Cantate «Il conto, per favore» insieme, ognuno con una melodia diversa.
+Tutti possono nominare una spezia. Usa la prima che senti per battezzare una nave.
+Fai due domande a risposta ovvia a un volontario. Deve trovare ogni volta una risposta sbagliata che abbia quasi senso.
+Inventa un segnale stradale utile al bancone di un bar e spiega la multa prevista.
+Offri una consulenza finanziaria a una nocciolina che ha appena ereditato un chiosco.
+Sei il portavoce di un gruppo di cannucce che sciopera. Elenca due richieste.
+Brinda con un avversario alla persona che inventerà i tavoli autopulenti. Chi vuole può accompagnare il brindisi con un sorso della propria bevanda.
+Un avversario nomina una verdura. Descrivi il suo sapore come se stessi recensendo un albergo.
+Annuncia i tre gusti del giorno in una gelateria per piccioni.
+Fai indovinare «sedia». Puoi fare solo tre domande che farebbe una sedia in cerca di lavoro.
+Mima una cannuccia convinta di essere una spada laser. Il tavolo prova a capire che cosa sei.
+Vendi una tazza senza fondo come un'innovazione. Il tavolo fa una domanda scomoda.
+Fai un brindisi al tuo io futuro e dagli un consiglio stranamente specifico. Se ti va, chiudi con un sorso della tua bevanda.
+Dichiara amore eterno alla prima cosa rotonda che trovi con lo sguardo.
+Ognuno può proporre una parola da menu. Metti insieme le prime due in un piatto e spiegane il successo.
+Sfida il tavolo a indovinare da dove esce il suono che stai imitando: una bottiglia di gazzosa appena aperta.
+Dichiara aperti i Giochi olimpici delle noccioline e annuncia la prima disciplina.
+Inventa il prezzo di un pasto in un ristorante sulla Luna. Chi si avvicina di più vince un applauso al rallentatore.
+Unisci il nome della tua bevanda a quello di un animale. Presenta il risultato come un prodotto di lusso. Puoi provarlo con un sorso della tua bevanda.
+~ Fino al tuo prossimo turno, fai un applauso di due battiti ogni volta che qualcuno sbaglia.
+Dedica un brindisi all'ultima persona che ha risposto bene. Inventale una medaglia e, se ti va, chiudi con un sorso della tua bevanda.
+Spiega una regola inventata del locale usando la voce di chi non vede l'ora di farla rispettare.
+~ Fino al tuo prossimo turno, per farti dare la parola alza una tazza immaginaria invece della mano.
+Fingi di ricevere un premio per il miglior rumore da lavastoviglie. Fai il rumore e il discorso di ringraziamento.
+In tre secondi, trova un suono che rappresenti il tuo punteggio attuale. Poi spiegalo.
+Annuncia l'arrivo di una pizza immaginaria come se fosse la fine di una guerra medievale.
+Il tavolo ti dà un mestiere. Fai un brindisi come la persona peggiore al mondo in quel mestiere.
+Inventa il rumore che farebbe un frigorifero quando si mette a ridere.
+Completa «Il barista entrò in biblioteca e…» con la conclusione più inaspettata che ti venga in mente.
+Di' «L'ho ordinato io» in modo che sembri prima una confessione e poi un trionfo.
+Fai un brindisi a un errore che ti è venuto talmente bene da sembrare intenzionale, anche inventato.
+Chiedi quanti cuori ha un polpo: uno, tre o «quanto basta». La risposta è tre. Spiega perché uno solo non gli bastava.
+Recluta un volontario per un duello tra bicchieri immaginari. Ognuno fa parlare il proprio bicchiere. Vince il complimento più strano.
+Inventa una storia di sole tre parole. Una deve essere «sottobicchiere».
+Pronuncia «Ultimo giro di applausi» con tre toni diversi. Il tavolo ti interrompe con un applauso quando ne trova uno convincente.
+Rispondi alla domanda «Da quanto tempo è aperto il locale?» come se fossi un vampiro che cerca di sembrare giovane.
+Brinda al tappo che è caduto e ha iniziato una nuova vita. Di' dove vive adesso. Puoi chiudere con un sorso di quello che hai nel bicchiere.
+Brinda al tuo bicchiere e chiedigli scusa per una cosa ridicola. Accetta le scuse al posto suo e, se ti va, fai un sorso.
+Brinda con un avversario alla pace tra il dolce e il salato. Puoi chiudere con un sorso della tua bevanda.
+Trasforma il numero del tuo punteggio nella temperatura di un pianeta immaginario. Avvisa i turisti di un pericolo ridicolo.
+Annuncia l'aroma della tua bevanda come se leggessi l'oroscopo. Puoi immaginarlo o fare un sorso per l'ispirazione.
+Dai tre indizi su un oggetto che tutti vedono. Parlane come fosse il sospettato in un poliziesco e lascia che il tavolo indovini.
+Fai una televendita per una cannuccia pieghevole che dà consigli di coppia. Dacci un assaggio dei suoi consigli.
+Prova a far capire al tavolo «conto separato» usando tre suoni e nessuna parola.
+~ Fino al tuo prossimo turno, se qualcuno dice un numero, mima un cassiere che batte lo scontrino.
+Tu e un volontario siete due baristi rivali. Gara di complimenti esagerati, due a testa.
+Descrivi il tuo ultimo errore come il titolo troppo lungo di un romanzo giallo.
+Fai l'annuncio del tuo matrimonio con un distributore automatico. Spiega come vi siete conosciuti.
+Parla della tua bevanda come se l'avessi incontrata dopo anni a una rimpatriata. Puoi salutarla con un sorso.
+Racconta cosa c'è scritto nell'ultima recensione di un ristorante gestito da un vulcano.
+Il tuo bicchiere ha vinto le elezioni. Fagli pronunciare la sua prima promessa e, se vuoi, festeggia con un sorso della tua bevanda.
+Un cucchiaino immaginario si è seduto al posto sbagliato. Commenta il momento come un documentario sugli animali.
+Di' due nomi reali di frutti e inventane un terzo. Se qualcuno indovina quello inventato, descrivine comunque il sapore.
+Prova a convincere il tavolo che lo stuzzicadenti è il miglior strumento musicale mai inventato. Fai una dimostrazione a bocca.
+Fai mimare un oggetto da cucina al tavolo dicendo soltanto «caldo» o «freddo» mentre si avvicinano alla soluzione.
+Il tavolo suggerisce un animale. Di' che cosa ordinerebbe nel bar più elegante della città e perché verrebbe cacciato.
+Mima un bicchiere di aranciata che prova a passare inosservato a un incontro di succhi di mela.
+Il tavolo è un'astronave. Spiega perché le patatine vanno allacciate prima del decollo.
+Mima la reazione di un turista che ha appena scoperto che i bagni del bar sono su una mongolfiera.
+Brinda alla fine della tua penitenza. Ringrazia gli effetti speciali, anche se sono stati solo i tuoi versi.
+Fai indovinare «aperitivo» con tre indizi. Uno dei tre deve essere palesemente inutile.
+Inventa il coro da stadio di una squadra il cui capitano è un'oliva.
+Lancia l'allarme per l'arrivo di un cliente invisibile. Di' come il personale può riconoscerlo.
+Nomina due gusti di una bibita. Uno è delizioso e l'altro è «ascensore». Difendi quello all'ascensore.
+Spiega la differenza tra un'oliva e un acino d'uva come se dovessi convincere una giuria.
+Assaggia un sorso della tua bevanda, anche per finta. Dai a quel gusto il titolo di una canzone disco.
+Fai un annuncio in stile aeroporto per un bicchiere che ha perso il volo.
+Mostra con le mani quanto è grande il panino inventato dal bar. Continua a correggerti man mano che descrivi gli ingredienti.
+Vendi a un avversario una bibita invisibile. La sua unica domanda è «È anche incolore?».
+Fingi che il tavolo sia un ascensore. Annuncia il piano più strano e spiega cosa c'è lì.
+Di' «L'ultimo salatino è mio» prima in preda al panico e poi con la calma di chi è in una spa.
+Scusa il tuo ritardo a un appuntamento immaginario. Dai tutta la colpa a un tostapane.
+Inventa il giuramento dei custodi delle bibite. Fai un saluto ufficiale o prendi un sorso della tua bevanda, come preferisci.
+Improvvisa il suono che emetterebbe il tuo bicchiere se lo mettessi in modalità aereo. Se vuoi, poi fai un sorso della tua bevanda.
+Presenta la tua squadra come una band di paese. Assegna a due persone strumenti immaginari incompatibili.
+Scegli una consonante e fai il rumore di un brindisi usando solo quella consonante e una vocale.
+Fai il trailer di un film in cui due sottobicchieri scoprono di essere stati scambiati alla nascita.
+Il bar ha finito i sottobicchieri. Suggerisci un sostituto da usare solo se il bar è su Marte.
+Ringrazia l'ultimo oggetto che hai toccato come se ti avesse salvato la vita in una telenovela.
+Improvvisa il titolo e la prima riga del diario segreto di una fetta di limone.
+Chiedi al tavolo di indovinare il tuo personaggio: sei un cubetto di ghiaccio in vacanza al sole. Puoi rispondere solo «Mi spiace, mi sto sciogliendo».
+Assaggia un sorso della tua bevanda, se ti va. Poi descrivila come se nascondesse un retrogusto di lunedì mattina. Puoi anche immaginare il gusto.
+Descrivi il tuo bicchiere come un attore in cerca di un ruolo. Dagli una battuta da provino e chiudi, se ti va, con un sorso della tua bevanda.
+Per un attimo la tua bevanda è un fossile raro. Fai l'annuncio della scoperta e, se ti va, chiudi con un sorso della tua bevanda.
+Descrivi il tuo bicchiere immaginario come se fosse il pezzo forte di una visita guidata al museo.
+Brinda al tuo talento più inutile, reale o inventato. Se vuoi, chiudi con un sorso di ciò che stai bevendo.
+Di' «cin cin» con la voce di un robot cui resta l'1% di batteria. Se vuoi, chiudi con un sorso della tua bevanda.
+Fai il doppiaggio di un limone spremuto che si rende conto di essere in una storia d'amore.
+Scegli un oggetto sul tavolo e inventa la superstizione che spiega perché porta fortuna.
+Fai un brindisi alla persona che ha deciso quanto deve essere lunga una cannuccia. Se vuoi, alza il mignolo e fai un sorso della tua bevanda.
+Tu e un volontario siete due speaker radiofonici. Annunciate nel modo più allegro possibile che è finito il guacamole.
+Descrivi una porta automatica come se fosse l'animale più timido del documentario.
+Fai un annuncio in due lingue immaginarie per dire che il bar sta chiudendo. Il tavolo vota la più credibile.
+Mima un cameriere che si accorge di avere portato un piatto pieno di api immaginarie.
+Fai un brindisi alla tua infanzia con la prima merendina che ti viene in mente. Se vuoi, chiudi con un sorso di quello che hai nel bicchiere.
+Fai un brindisi a chi ha inventato il pulsante «Salta intro». Chiudi con un inchino o, se ti va, con un sorso della tua bevanda.
+Improvvisa il ritornello di una canzone sull'ultimo cubetto rimasto nel congelatore.
+Tratta il tuo bicchiere come uno scettro. Promulga una legge folle per il regno e, se ti va, suggellala con un sorso della tua bevanda.
+Fai «cin cin» da diplomatico, da gallina e poi da navigatore satellitare.
+Inventa un brindisi di compleanno per la tua bevanda. Il regalo è una promessa assurda. Chiudi con un sorso solo se ti va.
+Mostra come un robot e un fantasma tirerebbero fuori una sedia. Il tavolo vota chi fa più rumore.
+Pronuncia «Tre tazze tristi» con l'intonazione di una notizia che ha sconvolto il Paese.
+Brinda ai calzini spaiati che ce l'hanno fatta. Se vuoi, festeggia con un sorso della tua bevanda.
+Indica una cosa in sala e inventa la frase che il suo avvocato le ha consigliato di ripetere.
+Il bar ha un fantasma. Lamentati con lui perché sposta sempre i sottobicchieri di un centimetro.
+Fai il conto alla rovescia da cinque come se da zero in poi iniziasse il divieto mondiale di patatine.
+Tu e un volontario fate il mimo di due camerieri che si contendono l'ultima mancia. Avete cinque secondi.
+Nomina un piatto che non entrerà mai nel menu di un ristorante per giraffe. Spiega perché.
+Imita il rumore di un distributore che ti restituisce la moneta e poi ci ripensa.
+Da' alla tua bevanda un soprannome da pugile e annuncia il suo ingresso sul ring. Puoi chiudere con un sorso.
+Chiedi al tuo bicchiere il permesso di berne un sorso. Risponditi con voce da drago. Se vuoi, assaggia un sorso della tua bevanda.
+Lancia una sfida a un avversario: a turno dite parole che iniziano per B. Fermatevi dopo sei parole o alla prima ripetizione.
+Dai a un volontario due secondi per dire il nome di un oggetto. Fai il verso dell'animale a cui quell'oggetto ti fa pensare.
+Spiega a un robot che cosa significa «offre la casa». Lui crede che debba trasferirsi.
+Alza il bicchiere, anche immaginario, e dedica un brindisi ai tavoli che traballano ma non mollano. Se ti va, chiudi con un sorso della tua bevanda.
+~ Fino al tuo prossimo turno, ogni volta che parte una risata annuncia «Il pubblico approva».
+Inventa la prima domanda di un quiz da pub per anatre. Il tavolo può rispondere solo con «qua».
+Fai indovinare «caffè» come in un quiz per alieni, senza dire «tazza», «mattina» o «bere».
+Inventa la suoneria di un telefono che riceve solo ordinazioni di tiramisù.
+Mima il capo di una banda di tovaglioli che ha perso il piano della rapina alla biscottiera.
+Dai una sola parola come indizio per «lavastoviglie». La parola deve suonare come un nome da pirata.
+Interpreta una persona che cerca di ordinare da bere in un bar completamente sott'acqua.
+Recensisci la serata da una a cinque stelle come se fossi il guardaroba del locale.
+Rispondi a «Che ore sono?» con il nome di una pietanza. Spiega perché quella è l'ora esatta.
+Annuncia l'apertura della borsa dei sottobicchieri. Spiega perché uno solo vale milioni.
+Tieni una breve conferenza stampa per spiegare perché una patatina è scomparsa sotto il tavolo.

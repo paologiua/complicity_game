@@ -1,40 +1,200 @@
-~ Habla en rima hasta tu próximo turno
-Imita durante 15 segundos un animal elegido por los rivales
-Canta el estribillo de una canción elegida por los rivales
-Da 10 saltos a la pata coja
-Cuenta tu momento más vergonzoso
-~ Habla con acento extranjero hasta tu próximo turno
-Baila sin música durante 20 segundos
-Haz un cumplido sincero a cada rival
-~ Mantén el equilibrio sobre un pie durante todo el próximo turno
-~ Narra el próximo turno como si fuera un partido de fútbol
-Imita a un famoso hasta que alguien adivine quién es
-Enseña la última foto que hiciste con el móvil
-Haz tu mejor risa de villano de película
-~ Llama a todos por un nombre equivocado hasta tu próximo turno
-Representa con mímica tu trabajo o tu día típico en 20 segundos
-Haz 5 flexiones o 10 sentadillas, eligen los rivales
-Di un trabalenguas tres veces seguidas sin equivocarte
-Desfila como en una pasarela de un lado a otro de la habitación
-~ Habla susurrando hasta tu próximo turno
-Inventa un eslogan publicitario para el equipo rival
-~ Habla como un robot hasta tu próximo turno
-Imita el sonido de tres animales: los demás tienen que adivinarlos todos
-~ Camina hacia atrás hasta tu próximo turno
-Di el abecedario al revés lo más rápido que puedas
-Cuenta un chiste: si nadie se ríe, cuenta otro
-~ Quédate como una estatua durante todo el próximo turno
-Presenta el tiempo de mañana como en la televisión
-Da un discurso de presidente de 20 segundos
-Imita a un rival hasta que los demás adivinen quién es
-Canta "Cumpleaños feliz" con voz de ópera
-Finge que hablas por teléfono con un extraterrestre durante 20 segundos
-Haz la mímica de un deporte: los demás tienen 15 segundos para adivinarlo
-Describe lo que comiste ayer como un crítico gastronómico
-Da la vuelta a la habitación saltando como un canguro
-~ Habla solo con preguntas hasta tu próximo turno
-Ponle un mote a cada jugador y explica por qué
-Haz tu mejor paso de baile de los ochenta
-~ Mantén un objeto en equilibrio sobre la cabeza durante todo el próximo turno
-Vende un objeto de la habitación como en la teletienda
-Cuenta tu día usando solo gestos
+~ Hasta tu próximo turno, intenta terminar cada frase con una rima. Valen las rimas horribles.
+El grupo elige un animal. Imítalo cuando lleva demasiado tiempo esperando su café.
+Canta un estribillo que conozcas como si le dieras las buenas noches a un gigante dormido.
+Finge desde tu asiento que das tres saltos en la Luna. Al aterrizar, haz como si todo hubiera salido según lo previsto.
+Cuenta en 20 segundos una metedura de pata inventada como si te hubiera valido una medalla.
+~ Hasta tu próximo turno, habla como si hicieras anuncios en un aeropuerto con un micrófono que falla.
+Baila diez segundos sin música. Cada vez que alguien dé una palmada, cambia de estilo.
+Haz un cumplido sincero a dos jugadores como si narraras las mejores jugadas de un partido.
+~ Durante todo el próximo turno, cada vez que alguien se ría, finge desde tu asiento que pierdes el equilibrio en la cuerda floja.
+~ Narra el próximo turno. Trata la lectura de la carta como el último penalti de una final.
+Elige un personaje famoso e imítalo pidiendo un bocadillo. El grupo tiene 15 segundos para adivinar quién es.
+Encuadra la escena con los dedos como si hicieras una foto. Luego vende esa foto imaginaria como portada de un disco.
+Haz la risa de un villano de película que intenta no despertar a su compañero de piso.
+~ Hasta tu próximo turno, llama a todos «Su Majestad» y haz una reverencia con la cabeza.
+Haz con mímica algo que haces cada mañana, como si protagonizaras una película de espías. El grupo tiene que adivinarlo.
+Entrena a dos dedos para que hagan cinco flexiones sobre la mesa o tu rodilla. La última es la más difícil.
+Di tres veces seguidas «tres tristes tigres tragaban trigo». Si te trabas, échale la culpa a los tigres.
+Desfila desde tu asiento y presenta tu zapato como la última novedad de la moda.
+~ Hasta tu próximo turno, habla en susurros como si dirigieras una misión secreta.
+Invéntate un eslogan para el equipo rival como si vendiera detergente. Promete algo absurdo.
+~ Hasta tu próximo turno, haz «bip» antes de responder, como un robot que aún está cargando.
+Haz los sonidos de tres animales como si actuaran en un concierto. El grupo intenta adivinar cuáles son.
+~ Hasta tu próximo turno, cada vez que alguien diga tu nombre, rebobina a cámara lenta el último gesto que hayas hecho.
+Recita el abecedario al revés como si llamaras a atención al cliente. Si te atascas, pide hablar con un responsable.
+Cuenta un chiste corto. Si nadie se ríe, comenta el silencio como si acabaras de batir un récord mundial.
+~ Durante todo el próximo turno, cada vez que alguien te mire, quédate inmóvil como una estatua de museo.
+Da el pronóstico del tiempo para el sofá. Incluye una lluvia de migas a última hora.
+Da un discurso presidencial de 20 segundos para convencer al país de que la siesta debería ser obligatoria.
+Imita cómo reaccionaría un rival al ganar contra todo pronóstico. El grupo tiene 15 segundos para adivinar quién es.
+Canta «Cumpleaños feliz» con voz de ópera para un objeto al que hayas decidido celebrarle el cumpleaños.
+Finge que te llama un extraterrestre. Intenta explicarle por qué la Tierra necesita tostadoras.
+Representa un deporte a cámara lenta, como en una repetición. El grupo tiene 15 segundos para adivinarlo.
+Reseña lo más sencillo que comiste ayer como un crítico gastronómico. Ponles una nota a las migas.
+Haz que un canguro imaginario dé tres saltitos con dos dedos. En el tercero, haz que caiga en un hoyo y narra el desastre.
+~ Hasta tu próximo turno, habla solo con preguntas, aunque alguien te pregunte cómo te llamas.
+Ponles a dos jugadores un nombre de superhéroe y un superpoder completamente inútil.
+Inventa un paso de baile de los ochenta que se llame «El fax atascado» y enséñaselo al grupo.
+~ Durante todo el próximo turno, finge que tienes un flan en la cabeza. Cada vez que alguien dé una palmada, haz como si evitaras que se cayera.
+Vende un objeto de la habitación como si estuvieras en la teletienda. Su mejor característica tiene que ser algo que ya tienen todos los objetos de ese tipo.
+Cuenta tu día con mímica en tres escenas. La última tiene que terminar como una telenovela.
+Pídele perdón a una silla por haberla dado por sentada.
+Haz como si abrieras un tarro con una tapa imposible de desenroscar. Cuando por fin ceda, finge que era fácil.
+Ponle nombre a un perfume con olor a oficina y susúrralo como en un anuncio de lujo.
+Explícale a una paloma imaginaria por qué no puede pagar el alquiler con migas.
+Ponle voz a una gota de lluvia que acaba de descubrir dónde va a caer.
+Explica cómo haces la cama como si acabaras de descubrir una técnica prohibida.
+Haz como si viajaras en un ascensor que para en tres pisos. En cada uno entra un pasajero invisible y queda menos sitio.
+Ponle un nombre de lucha libre a la persona de tu izquierda y anuncia su entrada al ring.
+Finge que eres el alcalde de una ciudad de gatos. Anuncia el nuevo horario de la siesta municipal.
+Describe una galleta que ha caído en la leche como si rodaras un documental sobre naufragios.
+Da una rueda de prensa tras perder al piedra, papel o tijera contra tu propia mano.
+Anuncia por megafonía que un tren se retrasa porque el maquinista no encuentra su calcetín de la suerte.
+Presenta tres tipos de silencio como si fueran los platos del menú del día.
+Finge que tu pulgar es un turista. Haz que le pida indicaciones al meñique.
+Da el horóscopo para quienes nacieron bajo el signo del Tapón.
+Explícale a un gato imaginario cómo se usa el timbre. Después, imita su respuesta.
+~ Hasta tu próximo turno, haz el ruido de una caja registradora cada vez que alguien diga «sí».
+Elige un objeto de la habitación e inventa la leyenda que explica por qué nadie se atreve a moverlo.
+Imita el ruido de una impresora a la que le han pedido que imprima algo largo y muy personal.
+Representa con las manos un día en la vida de un cangrejo. En la pausa para comer, el cangrejo contesta al teléfono.
+Inventa un titular de portada sobre lo último que ha pasado en la habitación y anúncialo como un vendedor de periódicos.
+Anuncia un nuevo helado con sabor a pasta de dientes. Describe el sabor que deja al final.
+Imita un despertador que intenta ser amable los tres primeros avisos y pierde la paciencia al cuarto.
+Declara la mesa oficialmente abierta al público. Finge que cortas la cinta y da las gracias a quien la montó.
+Elige dos objetos, ponle nombre a su grupo y canta la primera frase de su único éxito.
+Ponle voz a un guante que perdió a su pareja y acaba de ver a un calcetín en la misma situación.
+Interpreta a un camarero y a un cliente que señala a un perro y dice «Para mí, lo mismo que él».
+Finge que tu rodilla es una escritora famosa. Presenta su nuevo libro a la prensa y lee la primera frase.
+~ Hasta tu próximo turno, cada vez que alguien diga un número, finge que cuentas muy rápido con los dedos y asiente.
+Haz una cuña de radio para un curso de relajación que imparte una ardilla que llega tarde.
+Haz de guía turístico de la habitación y señala un lugar histórico totalmente inventado.
+Finge que dos dedos hacen cola en correos. Uno tiene que dejarle claro al otro que ha perdido su turno.
+Haz el sonido de la notificación que te gustaría oír cada vez que haces una tontería.
+Haz el alegato de un abogado que defiende ante el juez a una tostada quemada.
+Di tu nombre de tres maneras. Primero como un mago, después como un GPS y por último como un cocinero al que se le acaba de caer la cena.
+Imita una máquina expendedora que se ha quedado con el tentempié de alguien y hace como si nada.
+Da un discurso motivador a una pila agotada que ha perdido la confianza en sí misma.
+Describe un sorbo de agua como si fuera la final de un concurso televisivo de cocina. Haz una pausa dramática.
+Imita un estornudo en tres géneros de cine. Haz uno del oeste, otro de terror y otro de comedia romántica.
+Finge que vas a patentar un tenedor con mango. Explica por qué a nadie se le había ocurrido antes.
+Dóblate mientras finges que preparas un café. La voz tiene que llegar un segundo después de que muevas los labios.
+Inventa el peor nombre posible para un dentista y preséntate con él.
+Enséñale a un robot cómo saber si un chiste hace gracia. Demuéstrale cómo se hace una risa de compromiso.
+Finge que la mesa es un piano. Toca dos notas y mira con desaprobación la que has fallado.
+Di la última frase de una película en la que el verdadero villano resulta ser un paraguas.
+Presenta tu última pausa para ir al baño como un documental sobre las grandes expediciones.
+~ Hasta tu próximo turno, suelta un suspiro teatral cada vez que alguien diga «no», sin interrumpir.
+Inventa tres instrucciones para unos calcetines destinados a alguien que jamás ha visto un pie.
+Imita a un pingüino intentando desatascar una cremallera. Apláudete cuando lo consigas.
+Entra en una habitación imaginaria como detective. Acusa a la lámpara de saber demasiado.
+Haz un aviso por megafonía desde el espacio. El próximo asteroide llega antes de tiempo y no espera a nadie.
+Inventa una receta de tres ingredientes para alguien a quien se le acaba de quemar hasta el agua.
+Narra el adelantamiento de un caracol a otro en una carrera de Fórmula 1. Canta la victoria a cámara lenta.
+Inventa la excusa que pondría un mosquito por haber entrado en casa sin llamar.
+Finge que eres un espejo. Se acerca una persona imaginaria y tienes que avisarle de que hoy libras.
+Explica la gravedad como si fuera una regla que se inventó tu equipo para ganar.
+Entrevista a tu codo tras su gran actuación en el campeonato de reposabrazos.
+Haz el anuncio de bienvenida de una visita guiada al frigorífico. Avisa al grupo de que no moleste a los yogures.
+Cuenta en tres frases la historia de amor entre un rotulador y su tapón, separados por una mudanza.
+Haz como si intentaras doblar una sábana bajera. Al final, presume del resultado como si fuera un trofeo imaginario.
+Invéntate una norma de etiqueta para comer pizza en el ascensor. Haz una demostración con una porción imaginaria.
+Haz una proclamación real a la cucharilla que acabas de nombrar tu heredera oficial.
+Presenta tu dedo índice como el primer explorador que ha llegado al otro lado de la mesa.
+Finge que es tu primer día como fantasma. Intenta asustar a una silla e improvisa una excusa si no funciona.
+Bautiza un mueble de la habitación como si fuera un barco y anuncia su primer puerto de destino.
+~ Hasta tu próximo turno, cada vez que le pases algo a alguien, anúncialo como una entrega de parte del emperador.
+Invéntate un ritual de tres segundos para antes de abrir una bolsa de patatas fritas y enséñalo.
+Finge que recibes órdenes por un auricular invisible. Cumple dos órdenes fáciles y pon cara de no entender la tercera.
+Imita el mensaje del buzón de voz de un dragón de vacaciones.
+Di «Se ha acabado el papel higiénico» como en una película de terror.
+Ponle voz a una planta suculenta que acaba de descubrir que la han regado dos veces.
+Describe una ventana como si fuera el lanzamiento tecnológico del año. Enseña cómo se enciende.
+Imita a un chef que abre el horno y descubre que acaba de cocinar una sola aceituna.
+Da el discurso de un entrenador en el descanso. Su equipo está formado por sillas plegables.
+Imita un GPS aburrido porque el conductor no para de dar vueltas en la misma rotonda.
+Date un premio imaginario por la mejor entrada a una habitación. Da las gracias a la puerta en tu discurso.
+Lee el nombre del juego como si fuera la respuesta equivocada en un concurso en el que hay un millón en juego.
+Haz de dependiente que tiene que explicarle a un cliente que ya no quedan zapatos invisibles.
+Describe cómo cierras una puerta como si fuera un movimiento especial de videojuego y represéntalo.
+Haz el sonido de un ordenador viejo que acaba de descubrir que le han abierto 47 pestañas.
+Pide al grupo tres palabras al azar. Mételas en el título de una película que nadie vería.
+Pide al grupo que te haga una pregunta de entrevista de trabajo. Contesta como si aspiraras al puesto de catador de burbujas de jabón.
+El grupo señala un objeto a la vista sin decir nada. Descríbelo con tres pistas, de la más melodramática a la más obvia.
+Haz tres poses para la portada de un disco titulado «Se me ha olvidado a qué venía».
+Pide al grupo dos objetos cualesquiera. Improvisa una teoría absurda que los relacione con la desaparición de la Luna.
+Explica cómo abrir una puerta usando solo gestos. Por un momento, actúa como si el pomo estuviera en el otro lado.
+Pide prestado un aplauso al grupo. Cuando dejen de aplaudir, devuélvelo a tu manera.
+Elige una palabra que uses mucho. Dila primero como un insulto teatral y después como una declaración de amor.
+Pide que alguien pregunte «Perdona, ¿está ocupado?». Responde en tres frases, como un mago, un gorila y un astronauta.
+Haz con mímica tres maneras de escaquearte de una foto de grupo. La tercera tiene que ser la más obvia.
+Di «Sé perfectamente adónde vamos» tres veces, con menos seguridad en cada intento.
+Finge que recibes una llamada mientras te haces pasar por un pato. Intenta mantener la tapadera antes de colgar.
+Deja que el grupo elija una emoción. Haz con mímica cómo abriría un paquete que llevaba siglos esperando alguien que se siente así.
+Presenta el asiento de otro jugador como si fuera la obra más famosa de un museo. Señala un detalle.
+El grupo elige una letra. Invéntate una excusa de tres palabras para llegar tarde que empiecen todas por esa letra.
+Reacciona al ver que un ascensor se abre a una playa como un socorrista, un turista y el administrador del edificio.
+Llama a un número imaginario de emergencias domésticas para denunciar un cojín demasiado cómodo.
+Interpreta a dos personas que discuten sobre a quién le toca pulsar «Saltar intro». Empieza a mitad de la pelea.
+Di «Buenas noticias, he encontrado aparcamiento» como si revelaras el mayor secreto del universo.
+~ Hasta tu próximo turno, levanta la mano como en clase cada vez que alguien haga una pregunta.
+Finge que el grupo te ha pillado abriendo la nevera por quinta vez. Improvisa una coartada.
+Haz el tráiler de una película en la que dos personas se disputan el último enchufe libre.
+Haz con mímica que entras en casa sin hacer ruido. Al final, haz el ruido del zapato que te delata.
+Pide al grupo que elija una palabra corriente. Explica con solemnidad por qué, a partir de hoy, se pronuncia al revés.
+~ Hasta tu próximo turno, empieza cada respuesta con «Según la profecía…».
+Interpreta un mensaje de voz de cinco segundos grabado por error en mitad de un rodeo.
+Haz con mímica una pelea entre tus dos manos para decidir a cuál le toca apagar la luz.
+Pide al grupo cualquier nombre. Úsalo para el villano de un cuento y cuenta cómo consigue que le prohíban entrar en una panadería.
+Improvisa dos versos de una canción lacrimógena sobre un repartidor que llamó al timbre equivocado.
+Dile con toda la delicadeza posible a un dinosaurio recién contratado para lavar platos que sus brazos son un problema.
+Finge que vas pasando con un dedo los resultados de una búsqueda en internet. Cada resultado te decepciona más que el anterior.
+Pide al grupo un objeto y un color. Usa los dos en el título de tu autobiografía y dinos el subtítulo.
+Ponle el nombre de un planeta al sitio más lejano que alcances desde tu asiento y planta allí una bandera imaginaria.
+Forma una cara usando solo las manos. Haz que exprese sorpresa, asco y la duda de si se ha dejado el horno encendido.
+Haz una audición para el papel de puerta. Demuestra cómo interpretarías un portazo y un chirrido.
+Ofrécete como guía para visitar el lado oscuro de la almohada. Describe el programa del primer día.
+El grupo dice el nombre de un animal. Imita cómo pediría comida si tuviera que usar un telefonillo.
+Da tres pistas para reconocer a un verdadero experto en siestas. Haz una demostración de la última.
+Imita la voz de una caja de autoservicio cuando alguien intenta escanear una patata invisible.
+Imita a un perro que intenta hacerse pasar por una persona al teléfono. Acaba con «Perdón, se oye fatal».
+Improvisa un anuncio electoral para la fiesta de cumpleaños de un globo. Promételes algo también a los globos desinflados.
+Pon tres caras de foto de carné. En la tercera, date cuenta de que has pagado ocho copias.
+El grupo elige una palabra. Haz con mímica otra que rime con ella y deja que la adivinen.
+Haz el ruido que haría tu estómago si supiera leer un menú.
+Enséñale a un principiante cómo ganar el mundial de fingir que algo te da igual. Demuestra el movimiento final.
+Interpreta una escena dando la bienvenida a unos invitados. En el último segundo, date cuenta de que es su casa.
+Ponle voz a un semáforo que, por una vez, quiere saber adónde va todo el mundo.
+El grupo elige un oficio. Haz con mímica una tarea típica como si la acabaras de aprender con un tutorial malo.
+Explica por qué el plural de tu nombre debería ser irregular. Úsalo en una frase.
+Di «Me he olvidado las llaves», primero con alivio y luego con euforia. Deja que el grupo invente el motivo.
+~ Hasta tu próximo turno, haz el ruido de un televisor viejo al encenderse antes de responder.
+Pide al grupo dos nombres propios. Interpreta el primer intercambio de frases de dos detectives que se llamen así.
+Explícale a un coro de ranas que tendrá que cantar a capela. Dales la primera nota.
+Haz con mímica que encuentras una moneda. Deja que el grupo decida cómo lo celebras y hazlo.
+Di «Así está bien» tres veces, dejando cada vez más claro que no está bien en absoluto.
+Finge que tu perro imaginario acaba de adoptarte. Cuéntanos qué pone en la chapa de tu collar.
+Enséñale a un vampiro a hacer amigos en un pícnic. Da una regla y un ejemplo.
+Imita tu reacción ante un bocadillo altísimo. Estúdialo como si fuera una pared que vas a escalar.
+Pide al grupo un objeto. Dile a tu profesor imaginario que ese objeto se ha comido tus deberes y explica cómo.
+Haz de turista que le pone una estrella a la Luna. Su queja principal tiene que ser el aparcamiento.
+Inventa el baile de la lavadora desequilibrada. Acaba con el pitido de fin de lavado.
+Di dos frases como un pirata que descubre que el tesoro del mapa es un cuenco lleno de llaves viejas.
+Deja que el grupo elija entre «montaña», «playa» y «aparcamiento». Anuncia unas vacaciones allí con solo tres adjetivos.
+Imita el chirrido de una puerta y canta dos notas por encima. Finge que es un dúo.
+Anuncia el comienzo de un concurso de bostezos con la voz más enérgica que puedas.
+Inventa el saludo secreto de una sociedad de gente a la que se le dan fatal los saludos secretos. Enséñaselo al grupo.
+Explica en 15 segundos por qué descalificaron a tu personaje del campeonato de escondite entre fantasmas.
+El grupo elige algo aburrido. Descríbelo entre risitas como si supieras algo que los demás ignoran.
+Finge que das dos pasos en una zapatería del futuro. Pídele al dependiente que desactive una función absurda.
+Explica por qué has llevado un pato de goma a una cita con el notario. Habla como si fuera obvio.
+Haz un cántico de estadio para alguien que acaba de conectar un USB a la primera.
+Finge que has ganado el premio al peor disfraz del mundo. Describe el disfraz y explica de quién se suponía que ibas.
+Haz los ruidos de una silla de oficina que gana una carrera. Imita la salida, el adelantamiento y la llegada a meta.
+Elige un color. Haz un brindis imaginario por su renuncia oficial al arcoíris.
+Elige un objeto y finge que acaba de volver de vacaciones. Haz que cuente el peor momento del viaje.
+Haz el aplauso más lento del mundo. Después de tres palmadas, mira tus manos como si te hubieran decepcionado.
+Pide al grupo una frase inocente. Repítela como si fuera una contraseña que intentas decir con discreción delante de todos.
+Cuenta un chiste a cámara lenta. Al llegar al remate, imita unas risas enlatadas a velocidad normal.
+Pide al grupo un género musical. Canta en ese estilo una frase de una canción inventada sobre la última miga de la bolsa.
+Da el discurso de clausura como si el juego hubiera acabado por culpa de un botón que ponía «No pulsar».
